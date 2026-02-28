@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Garage des Charmilles – Garage automobile premium à Nevers</title>
+<meta name="description" content="Garage des Charmilles à Nevers – 4,9/5 sur Google · 104 avis. Diagnostic, freins, pneus, vidange, électrique. 03 86 61 08 20"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Garage des Charmilles","address":{"@type":"PostalAddress","streetAddress":"19 Place Chaméane","addressLocality":"Nevers","postalCode":"58000","addressCountry":"FR"},"telephone":"+33386610820","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"104"}}</script>
+<style>
+:root {
+  --f: 'Figtree',-apple-system,'SF Pro Display',sans-serif;
+  --ease: cubic-bezier(.4,0,.2,1);
+  --spring: cubic-bezier(.34,1.56,.64,1);
+  --t: .4s; --tf: .2s;
+  --blur-md: blur(30px) saturate(160%);
+  --blur-lg: blur(40px) saturate(175%);
+  --sh-sm: 0 4px 24px rgba(70,100,180,.07),0 1px 4px rgba(70,100,180,.04);
+  --sh-md: 0 8px 40px rgba(70,100,180,.10),0 2px 8px rgba(70,100,180,.05);
+  --sh-lg: 0 20px 60px rgba(70,100,180,.13),0 4px 16px rgba(70,100,180,.06);
+  --sh-xl: 0 32px 80px rgba(70,100,180,.17),0 8px 24px rgba(70,100,180,.07);
+  --tx1: rgba(8,12,28,.90); --tx2: rgba(25,40,85,.65); --tx3: rgba(40,60,120,.38);
+  --ac: #1a56db; --ac2: #4080ff;
+  --r1:16px; --r2:22px; --r3:28px; --r4:36px; --r5:44px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--f);min-height:100vh;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(188,215,248,.92) 0%, transparent 42%),
+    radial-gradient(ellipse at 88% 18%, rgba(205,222,255,.85) 0%, transparent 38%),
+    radial-gradient(ellipse at 55% 58%, rgba(215,228,255,.70) 0%, transparent 46%),
+    radial-gradient(ellipse at 78% 88%, rgba(190,212,250,.80) 0%, transparent 38%),
+    radial-gradient(ellipse at 20% 80%, rgba(200,218,252,.65) 0%, transparent 36%),
+    linear-gradient(148deg,#eef3fb 0%,#e3ecf9 38%,#eaeff9 68%,#e0eaf7 100%);
+  background-attachment:fixed;
+}
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.020'/%3E%3C/svg%3E");
+  background-size:256px;
+}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0;animation:bflt var(--bd,20s) ease-in-out infinite alternate;}
+.b1{width:580px;height:580px;top:-140px;left:-80px;background:radial-gradient(circle,rgba(175,208,248,.52),transparent 70%);--bd:19s;}
+.b2{width:500px;height:500px;top:38%;right:-110px;background:radial-gradient(circle,rgba(185,214,255,.48),transparent 70%);--bd:24s;animation-delay:-7s;}
+.b3{width:460px;height:460px;bottom:-90px;left:22%;background:radial-gradient(circle,rgba(198,218,255,.44),transparent 70%);--bd:17s;animation-delay:-4s;}
+.b4{width:340px;height:340px;top:28%;left:42%;background:radial-gradient(circle,rgba(210,225,255,.32),transparent 70%);--bd:21s;animation-delay:-11s;}
+@keyframes bflt{0%{transform:translate(0,0) scale(1)}100%{transform:translate(28px,22px) scale(1.07)}}
+nav,main,footer,.mbar{position:relative;z-index:1}
+
+/* SVG ICONS */
+.ico{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+.ico svg{display:block;}
+
+/* NAV */
+.nav{
+  position:fixed;top:14px;left:50%;transform:translateX(-50%);
+  z-index:200;width:calc(100% - 36px);max-width:940px;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(28px) saturate(170%);-webkit-backdrop-filter:blur(28px) saturate(170%);
+  border:1px solid rgba(255,255,255,0.24);border-radius:100px;
+  box-shadow:0 4px 28px rgba(70,100,180,.09),inset 0 1px 0 rgba(255,255,255,.42);
+  padding:9px 12px 9px 22px;transition:all var(--t) var(--ease);
+}
+.nav.on{background:rgba(255,255,255,0.18);box-shadow:0 8px 40px rgba(70,100,180,.13),inset 0 1px 0 rgba(255,255,255,.48);}
+.ni{display:flex;align-items:center;gap:6px;}
+.nl{font-size:14px;font-weight:700;letter-spacing:-.025em;color:var(--tx1);flex:1;white-space:nowrap;}
+.nlinks{display:flex;gap:2px;flex:1;justify-content:center;}
+.nlinks a{text-decoration:none;font-size:13px;font-weight:550;color:var(--tx2);padding:6px 13px;border-radius:100px;transition:all var(--tf) var(--ease);letter-spacing:-.01em;}
+.nlinks a:hover{background:rgba(255,255,255,0.22);color:var(--tx1);}
+
+/* BUTTONS */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 22px;border-radius:100px;
+  font-family:var(--f);font-size:15px;font-weight:650;letter-spacing:-.02em;
+  cursor:pointer;border:none;text-decoration:none;
+  transition:all var(--t) var(--ease);white-space:nowrap;
+}
+.btn:active{transform:scale(.93)!important;}
+.bp{
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(25px) saturate(160%);-webkit-backdrop-filter:blur(25px) saturate(160%);
+  border:1px solid rgba(255,255,255,0.25);
+  box-shadow:0 8px 30px rgba(70,100,180,.08),inset 0 1px 0 rgba(255,255,255,.42);
+  color:var(--tx1);
+}
+.bp:hover{background:rgba(255,255,255,0.25);transform:translateY(-2px);box-shadow:0 12px 40px rgba(70,100,180,.12),inset 0 1px 0 rgba(255,255,255,.5);}
+.bpr{
+  background:linear-gradient(135deg,rgba(26,86,219,.82) 0%,rgba(64,128,255,.82) 100%);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(100,160,255,.28);
+  box-shadow:0 8px 32px rgba(26,86,219,.26),inset 0 1px 0 rgba(255,255,255,.22);
+  color:rgba(255,255,255,.95);
+}
+.bpr:hover{background:linear-gradient(135deg,rgba(26,86,219,.94) 0%,rgba(64,128,255,.94) 100%);transform:translateY(-2px);box-shadow:0 14px 44px rgba(26,86,219,.35),inset 0 1px 0 rgba(255,255,255,.28);}
+.bpr .ico svg{stroke:rgba(255,255,255,.9);}
+.bsm{padding:9px 17px;font-size:13px;}
+.blg{padding:17px 34px;font-size:17px;}
+.bfw{width:100%;justify-content:center;}
+
+/* TYPOGRAPHY */
+.lx{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--ac);margin-bottom:10px;display:block;}
+.t1{font-size:clamp(44px,7.5vw,86px);font-weight:800;letter-spacing:-.046em;line-height:.97;color:var(--tx1);}
+.t2{font-size:clamp(30px,4vw,50px);font-weight:760;letter-spacing:-.04em;line-height:1.04;color:var(--tx1);}
+.t3{font-size:19px;font-weight:660;letter-spacing:-.03em;color:var(--tx1);}
+.bl{font-size:17px;line-height:1.66;color:var(--tx2);letter-spacing:-.015em;}
+.gt{background:linear-gradient(135deg,var(--ac) 0%,#5f9fff 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+
+/* SECTION */
+.sec{padding:88px 22px;}
+.sw{
+  max-width:1100px;margin:0 auto;
+  background:rgba(255,255,255,0.06);
+  backdrop-filter:var(--blur-md);-webkit-backdrop-filter:var(--blur-md);
+  border:1px solid rgba(255,255,255,0.16);
+  border-radius:var(--r4);box-shadow:var(--sh-md);
+  padding:60px 52px;overflow:hidden;position:relative;
+}
+.sw::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.04) 0%,transparent 55%);pointer-events:none;}
+.sh{text-align:center;margin-bottom:50px;}
+.sh .lx{margin-bottom:12px;}
+.sh .t2{margin-bottom:12px;}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:128px 22px 88px;}
+.hw{max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+.rbadge{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:8px 17px;margin-bottom:26px;
+  background:rgba(255,255,255,0.14);
+  backdrop-filter:blur(25px) saturate(160%);-webkit-backdrop-filter:blur(25px) saturate(160%);
+  border:1px solid rgba(255,255,255,0.28);border-radius:100px;
+  box-shadow:0 4px 20px rgba(70,100,180,.07),inset 0 1px 0 rgba(255,255,255,.44);
+}
+.rb-stars{display:flex;gap:3px;align-items:center;}
+.rb-stars svg{fill:rgba(212,146,44,1);stroke:none;}
+.rdiv{width:1px;height:13px;background:rgba(40,60,120,.18);}
+.rt{font-size:13px;font-weight:660;color:var(--tx2);letter-spacing:-.01em;}
+.htitle{margin-bottom:18px;}
+.hsub{margin-bottom:34px;max-width:470px;}
+.hact{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px;}
+.htags{display:flex;flex-wrap:wrap;gap:7px;}
+.tag{
+  padding:6px 14px;
+  background:rgba(255,255,255,0.10);
+  backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);
+  border:1px solid rgba(255,255,255,0.19);border-radius:100px;
+  font-size:12px;font-weight:600;color:var(--tx2);
+  box-shadow:0 2px 10px rgba(70,100,180,.04);
+  transition:all var(--tf) var(--ease);
+}
+.tag:hover{background:rgba(255,255,255,.20);transform:translateY(-1px);}
+
+/* HERO PANEL */
+.hp{
+  background:rgba(255,255,255,0.09);
+  backdrop-filter:blur(38px) saturate(172%);-webkit-backdrop-filter:blur(38px) saturate(172%);
+  border:1px solid rgba(255,255,255,0.22);border-radius:var(--r5);
+  box-shadow:var(--sh-xl),inset 0 1px 0 rgba(255,255,255,.36);
+  padding:9px;display:flex;flex-direction:column;gap:5px;
+}
+.hpr{
+  display:flex;align-items:center;gap:14px;
+  padding:15px 17px;
+  background:rgba(255,255,255,0.07);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,0.15);border-radius:26px;
+  transition:all var(--tf) var(--ease);
+}
+.hpr:hover{background:rgba(255,255,255,0.15);transform:translateX(3px);}
+.hpi{
+  width:38px;height:38px;border-radius:12px;flex-shrink:0;
+  background:rgba(26,86,219,.08);
+  border:1px solid rgba(26,86,219,.12);
+  display:flex;align-items:center;justify-content:center;
+}
+.hpi svg{stroke:var(--ac);}
+.hpt{display:flex;flex-direction:column;gap:2px;}
+.hptt{font-size:14px;font-weight:660;letter-spacing:-.022em;color:var(--tx1);}
+.hps{font-size:12px;color:var(--tx3);font-weight:500;}
+
+/* SERVICES */
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;}
+.sc{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:var(--blur-md);-webkit-backdrop-filter:var(--blur-md);
+  border:1px solid rgba(255,255,255,0.20);border-radius:var(--r3);
+  box-shadow:var(--sh-sm);padding:26px 24px;
+  transition:all var(--t) var(--ease);position:relative;overflow:hidden;cursor:default;
+}
+.sc::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.055) 0%,transparent 58%);border-radius:inherit;pointer-events:none;}
+.sc:hover{background:rgba(255,255,255,0.15);transform:translateY(-5px) scale(1.014);box-shadow:var(--sh-lg);border-color:rgba(255,255,255,.30);}
+.sc-icon{
+  width:44px;height:44px;border-radius:14px;margin-bottom:16px;
+  background:rgba(26,86,219,.07);
+  border:1px solid rgba(26,86,219,.10);
+  display:flex;align-items:center;justify-content:center;
+}
+.sc-icon svg{stroke:var(--ac);}
+.sc h3{font-size:15px;font-weight:700;letter-spacing:-.024em;color:var(--tx1);margin-bottom:7px;}
+.sc p{font-size:13px;line-height:1.6;color:var(--tx2);}
+
+/* REVIEWS */
+.svp{overflow:hidden;border-radius:var(--r2);position:relative;}
+.strack{display:flex;gap:11px;transition:transform .5s cubic-bezier(.4,0,.2,1);}
+.rc{
+  min-width:310px;flex-shrink:0;
+  background:rgba(255,255,255,0.07);
+  backdrop-filter:blur(35px) saturate(162%);-webkit-backdrop-filter:blur(35px) saturate(162%);
+  border:1px solid rgba(255,255,255,0.16);border-radius:var(--r3);
+  box-shadow:var(--sh-sm);padding:26px;
+  display:flex;flex-direction:column;gap:14px;
+  transition:all var(--t) var(--ease);
+}
+.rc:hover{background:rgba(255,255,255,0.13);transform:translateY(-4px);box-shadow:var(--sh-md);}
+.rcs{display:flex;gap:3px;}
+.rcs svg{fill:rgba(212,146,44,1);stroke:none;}
+.rct{font-size:14px;line-height:1.73;color:var(--tx2);font-style:italic;flex:1;}
+.rca{display:flex;align-items:center;gap:10px;}
+.rcav{
+  width:36px;height:36px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,rgba(26,86,219,.45) 0%,rgba(64,128,255,.45) 100%);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border:1px solid rgba(100,160,255,.22);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.92);font-size:13px;font-weight:700;
+}
+.rcn{font-size:13px;font-weight:660;color:var(--tx1);}
+.rcd{font-size:11px;color:var(--tx3);}
+.snav{display:flex;align-items:center;justify-content:center;gap:13px;margin-top:26px;}
+.snb{
+  width:40px;height:40px;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);
+  border:1px solid rgba(255,255,255,0.22);border-radius:50%;
+  cursor:pointer;color:var(--tx1);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 14px rgba(70,100,180,.07);
+  transition:all var(--tf) var(--spring);
+}
+.snb:hover{background:rgba(255,255,255,.22);transform:scale(1.13);}
+.snb:active{transform:scale(.9);}
+.sdots{display:flex;gap:5px;}
+.sdot{height:6px;width:6px;border-radius:100px;background:rgba(26,86,219,.20);transition:all .35s var(--ease);cursor:pointer;}
+.sdot.on{background:var(--ac);width:19px;}
+
+/* HORAIRES */
+.hl{display:grid;grid-template-columns:1fr 1.2fr;gap:46px;align-items:start;}
+.hinfo .t2{margin-bottom:14px;}
+.hadr{
+  font-size:14px;color:var(--tx2);line-height:1.7;
+  padding:14px 18px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,0.18);border-radius:var(--r1);
+  margin-bottom:18px;
+  display:flex;gap:10px;align-items:flex-start;
+}
+.hadr svg{stroke:var(--ac);flex-shrink:0;margin-top:2px;}
+.htbl{
+  background:rgba(255,255,255,0.07);
+  backdrop-filter:var(--blur-md);-webkit-backdrop-filter:var(--blur-md);
+  border:1px solid rgba(255,255,255,0.17);border-radius:var(--r3);
+  overflow:hidden;box-shadow:var(--sh-sm);
+}
+.hr2{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:13px 20px;border-bottom:1px solid rgba(255,255,255,.09);
+  transition:background var(--tf) var(--ease);
+}
+.hr2:last-child{border-bottom:none;}
+.hr2.op:hover{background:rgba(255,255,255,.10);}
+.hd{font-size:14px;font-weight:660;letter-spacing:-.02em;color:var(--tx1);}
+.hr2.cl .hd{color:var(--tx3);}
+.ht{font-size:13px;color:var(--tx2);}
+.hr2.cl .ht{color:var(--tx3);font-style:italic;}
+.hdot{width:7px;height:7px;border-radius:50%;background:#34c759;box-shadow:0 0 6px rgba(52,199,89,.48);}
+.hr2.cl .hdot{background:rgba(100,110,140,.22);box-shadow:none;}
+
+/* CONTACT */
+.cl2{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start;}
+.cleft{display:flex;flex-direction:column;align-items:flex-start;gap:18px;}
+.cicon{
+  width:56px;height:56px;
+  background:rgba(26,86,219,.09);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(26,86,219,.14);border-radius:18px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(26,86,219,.08);
+}
+.cicon svg{stroke:var(--ac);}
+.cphone{
+  font-size:38px;font-weight:800;letter-spacing:-.04em;
+  background:linear-gradient(135deg,var(--ac) 0%,var(--ac2) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  text-decoration:none;line-height:1;transition:opacity var(--tf);
+}
+.cphone:hover{opacity:.72;}
+.cav{font-size:14px;color:var(--tx2);line-height:1.65;}
+.trust-list{display:flex;flex-direction:column;gap:8px;margin-top:4px;}
+.trust-item{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:7px 14px;width:fit-content;
+  background:rgba(255,255,255,0.10);
+  backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);
+  border:1px solid rgba(255,255,255,0.19);border-radius:100px;
+  font-size:13px;font-weight:600;color:var(--tx2);
+}
+.trust-item svg{stroke:var(--ac);flex-shrink:0;}
+.cform-wrap{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:var(--blur-md);-webkit-backdrop-filter:var(--blur-md);
+  border:1px solid rgba(255,255,255,0.20);border-radius:var(--r3);
+  box-shadow:var(--sh-md);padding:30px;
+}
+.cform{display:flex;flex-direction:column;gap:13px;}
+.fg{display:flex;flex-direction:column;gap:5px;}
+.fg label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tx3);}
+.fg input,.fg textarea{
+  padding:11px 15px;
+  background:rgba(255,255,255,0.10);
+  backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);
+  border:1px solid rgba(255,255,255,0.22);border-radius:var(--r1);
+  font-family:var(--f);font-size:14px;color:var(--tx1);
+  outline:none;resize:vertical;transition:all var(--tf) var(--ease);
+}
+.fg input:focus,.fg textarea:focus{
+  background:rgba(255,255,255,0.18);
+  border-color:rgba(26,86,219,.33);
+  box-shadow:0 0 0 3px rgba(26,86,219,.09);
+}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--tx3);}
+.fok{
+  display:none;text-align:center;font-size:14px;font-weight:560;
+  color:#22c55e;padding:11px;
+  background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.14);
+  border-radius:var(--r1);
+}
+.fok.show{display:block;}
+
+/* FOOTER */
+footer{padding:24px 22px 96px;}
+.fgw{
+  max-width:1100px;margin:0 auto;
+  background:rgba(255,255,255,0.07);
+  backdrop-filter:blur(25px) saturate(152%);-webkit-backdrop-filter:blur(25px) saturate(152%);
+  border:1px solid rgba(255,255,255,0.17);border-radius:var(--r3);
+  box-shadow:var(--sh-sm);
+  padding:22px 28px;
+  display:flex;align-items:center;justify-content:center;
+  flex-wrap:wrap;gap:7px 16px;font-size:12px;color:var(--tx2);
+}
+.fgw strong{font-weight:700;color:var(--tx1);}
+.fgw a{color:var(--ac);text-decoration:none;}
+.fdv{width:1px;height:11px;background:rgba(70,100,180,.17);}
+
+/* MOBILE BAR */
+.mbar{
+  display:none;position:fixed;bottom:18px;left:50%;transform:translateX(-50%);
+  z-index:300;
+  background:rgba(255,255,255,0.17);
+  backdrop-filter:blur(32px) saturate(180%);-webkit-backdrop-filter:blur(32px) saturate(180%);
+  border:1px solid rgba(255,255,255,0.32);border-radius:100px;
+  box-shadow:0 12px 48px rgba(70,100,180,.17),inset 0 1px 0 rgba(255,255,255,.50);
+  padding:5px;flex-direction:row;gap:5px;
+}
+.mb{
+  display:flex;align-items:center;gap:8px;padding:12px 21px;border-radius:100px;
+  font-family:var(--f);font-size:14px;font-weight:700;text-decoration:none;
+  letter-spacing:-.02em;transition:all var(--tf) var(--spring);
+}
+.mb:active{transform:scale(.93);}
+.mbc{
+  background:linear-gradient(135deg,rgba(26,86,219,.88) 0%,rgba(64,128,255,.88) 100%);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid rgba(100,160,255,.24);color:rgba(255,255,255,.95);
+  box-shadow:0 4px 16px rgba(26,86,219,.24);
+}
+.mbc svg{stroke:rgba(255,255,255,.9);}
+.mbm{color:var(--tx1);background:rgba(255,255,255,.10);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.18);}
+.mbm svg{stroke:var(--tx1);}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .54s var(--ease),transform .54s var(--ease);}
+.rv.in{opacity:1;transform:translateY(0);}
+
+/* FLOAT */
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.flt{animation:flt 7s ease-in-out infinite;}
+.flt:nth-child(2n){animation-duration:8.3s;animation-delay:-2s;}
+.flt:nth-child(3n){animation-duration:6.6s;animation-delay:-4s;}
+.flt:hover{animation-play-state:paused;}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hw{grid-template-columns:1fr;text-align:center;gap:42px;}
+  .rbadge,.hsub{margin-inline:auto;}
+  .hact{justify-content:center;}
+  .htags{justify-content:center;}
+  .hp{max-width:390px;margin:0 auto;}
+  .hl{grid-template-columns:1fr;}
+  .cl2{grid-template-columns:1fr;}
+  .sw{padding:42px 30px;}
+  .nlinks{display:none;}
+  .sg{grid-template-columns:repeat(2,1fr);}
+  .cleft{align-items:center;text-align:center;}
+  .trust-item{margin:0 auto;}
+}
+@media(max-width:600px){
+  .sec{padding:58px 16px;}
+  .sw{padding:30px 18px;border-radius:var(--r3);}
+  .sg{grid-template-columns:1fr;}
+  .rc{min-width:calc(100vw - 76px);}
+  .mbar{display:flex;}
+  footer{padding-bottom:108px;}
+  .t1{font-size:40px;}
+  .t2{font-size:27px;}
+  .cphone{font-size:28px;}
+  .hero{padding:118px 16px 78px;}
+  .blg{padding:16px 28px;font-size:16px;}
+}
+</style>
+</head>
+<body>
+
+<div class="blob b1" aria-hidden="true"></div>
+<div class="blob b2" aria-hidden="true"></div>
+<div class="blob b3" aria-hidden="true"></div>
+<div class="blob b4" aria-hidden="true"></div>
+
+<!-- SVG DEFS (sprites) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="ic-phone" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/>
+  </symbol>
+  <symbol id="ic-map" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+  </symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+  </symbol>
+  <symbol id="ic-wrench" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+  </symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+  </symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+  </symbol>
+  <symbol id="ic-battery" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="6" width="18" height="12" rx="2"/><line x1="23" y1="13" x2="23" y2="11"/><line x1="7" y1="10" x2="7" y2="14"/><line x1="11" y1="12" x2="5" y2="12"/>
+  </symbol>
+  <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+  </symbol>
+  <symbol id="ic-brake" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/>
+  </symbol>
+  <symbol id="ic-circle" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/>
+  </symbol>
+  <symbol id="ic-wind" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.59 4.59A2 2 0 1111 8H2m10.59 11.41A2 2 0 1014 16H2m15.73-8.27A2.5 2.5 0 1119.5 12H2"/>
+  </symbol>
+  <symbol id="ic-settings" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+  </symbol>
+  <symbol id="ic-zap" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+  </symbol>
+  <symbol id="ic-droplet" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/>
+  </symbol>
+  <symbol id="ic-refresh" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/>
+  </symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="20 6 9 17 4 12"/>
+  </symbol>
+  <symbol id="ic-chevron-left" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="15 18 9 12 15 6"/>
+  </symbol>
+  <symbol id="ic-chevron-right" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="9 18 15 12 9 6"/>
+  </symbol>
+  <symbol id="ic-send" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+  </symbol>
+  <symbol id="ic-map-pin" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+  </symbol>
+  <symbol id="ic-award" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+  </symbol>
+</svg>
+
+<!-- NAV -->
+<nav class="nav" id="nav" aria-label="Navigation">
+  <div class="ni">
+    <span class="nl">Garage des Charmilles</span>
+    <div class="nlinks">
+      <a href="#services">Services</a>
+      <a href="#avis">Avis</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="tel:+33386610820" class="btn bp bsm">
+      <svg class="ico" width="14" height="14"><use href="#ic-phone"/></svg>
+      Appeler
+    </a>
+  </div>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hw">
+    <div>
+      <div class="rbadge rv" data-d="0">
+        <div class="rb-stars">
+          <svg width="13" height="13"><use href="#ic-star"/></svg>
+          <svg width="13" height="13"><use href="#ic-star"/></svg>
+          <svg width="13" height="13"><use href="#ic-star"/></svg>
+          <svg width="13" height="13"><use href="#ic-star"/></svg>
+          <svg width="13" height="13"><use href="#ic-star"/></svg>
+        </div>
+        <span class="rdiv" aria-hidden="true"></span>
+        <span class="rt"><span class="cnt" data-to="4.9" data-dc="1">4.9</span>/5 · <span class="cnt" data-to="104" data-dc="0">104</span> avis Google</span>
+      </div>
+      <h1 class="t1 htitle rv" data-d="65">
+        Le garage<br/>
+        <span class="gt">de confiance</span><br/>
+        à Nevers
+      </h1>
+      <p class="bl hsub rv" data-d="130">
+        Expertise automobile, accueil rapide<br/>et transparence totale depuis 15 ans.
+      </p>
+      <div class="hact rv" data-d="195">
+        <a href="tel:+33386610820" class="btn bpr blg">
+          <svg class="ico" width="17" height="17"><use href="#ic-phone"/></svg>
+          Appeler maintenant
+        </a>
+        <a href="https://maps.google.com/?q=19+Place+Chaméane+58000+Nevers" target="_blank" rel="noopener" class="btn bp blg">
+          <svg class="ico" width="17" height="17" style="stroke:var(--tx1)"><use href="#ic-map-pin"/></svg>
+          Itinéraire
+        </a>
+      </div>
+      <div class="htags rv" data-d="260">
+        <span class="tag">Diagnostic</span>
+        <span class="tag">Freins</span>
+        <span class="tag">Pneus</span>
+        <span class="tag">Vidange</span>
+        <span class="tag">Électrique</span>
+        <span class="tag">Toutes marques</span>
+      </div>
+    </div>
+
+    <div class="hp flt rv" data-d="95">
+      <div class="hpr">
+        <div class="hpi"><svg width="18" height="18"><use href="#ic-star"/></svg></div>
+        <div class="hpt"><span class="hptt">4,9 / 5 sur Google</span><span class="hps">104 avis clients vérifiés</span></div>
+      </div>
+      <div class="hpr">
+        <div class="hpi"><svg width="18" height="18"><use href="#ic-wrench"/></svg></div>
+        <div class="hpt"><span class="hptt">Diagnostic complet</span><span class="hps">Toutes marques & modèles</span></div>
+      </div>
+      <div class="hpr">
+        <div class="hpi"><svg width="18" height="18"><use href="#ic-shield"/></svg></div>
+        <div class="hpt"><span class="hptt">Garage de confiance</span><span class="hps">15 ans d'expérience à Nevers</span></div>
+      </div>
+      <div class="hpr">
+        <div class="hpi"><svg width="18" height="18"><use href="#ic-clock"/></svg></div>
+        <div class="hpt"><span class="hptt">Ouvert dès 8h30</span><span class="hps">Lu · Ma · Je · Ve</span></div>
+      </div>
+      <div class="hpr">
+        <div class="hpi"><svg width="18" height="18"><use href="#ic-map-pin"/></svg></div>
+        <div class="hpt"><span class="hptt">19 Place Chaméane</span><span class="hps">58000 Nevers — accès facile</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="sw rv">
+    <div class="sh">
+      <span class="lx">Nos prestations</span>
+      <h2 class="t2">Tout pour votre véhicule</h2>
+      <p class="bl" style="max-width:490px;margin:0 auto">Des interventions précises, réalisées par des techniciens passionnés.</p>
+    </div>
+    <div class="sg">
+      <div class="sc flt rv" data-d="0">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-refresh"/></svg></div>
+        <h3>Alignement des roues</h3><p>Géométrie précise pour une tenue de route optimale et usure uniforme des pneus.</p>
+      </div>
+      <div class="sc flt rv" data-d="55">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-battery"/></svg></div>
+        <h3>Batterie</h3><p>Diagnostic, remplacement et vérification complète du circuit de charge électrique.</p>
+      </div>
+      <div class="sc flt rv" data-d="110">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-search"/></svg></div>
+        <h3>Diagnostic moteur</h3><p>Lecture des codes défauts et analyse approfondie de tous les systèmes embarqués.</p>
+      </div>
+      <div class="sc flt rv" data-d="0">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-brake"/></svg></div>
+        <h3>Freins</h3><p>Plaquettes, disques, liquide de frein — sécurité maximale garantie à chaque visite.</p>
+      </div>
+      <div class="sc flt rv" data-d="55">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-circle"/></svg></div>
+        <h3>Pneus</h3><p>Montage, équilibrage, pression et conseil personnalisé selon votre usage.</p>
+      </div>
+      <div class="sc flt rv" data-d="110">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-wind"/></svg></div>
+        <h3>Filtres habitacle</h3><p>Remplacement pour un air sain et une climatisation performante toute l'année.</p>
+      </div>
+      <div class="sc flt rv" data-d="0">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-settings"/></svg></div>
+        <h3>Direction & suspensions</h3><p>Confort retrouvé, précision et sécurité de la direction assurées.</p>
+      </div>
+      <div class="sc flt rv" data-d="55">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-zap"/></svg></div>
+        <h3>Systèmes électriques</h3><p>Diagnostics électroniques, faisceaux, capteurs et remplacement de calculateurs.</p>
+      </div>
+      <div class="sc flt rv" data-d="110">
+        <div class="sc-icon"><svg width="22" height="22"><use href="#ic-droplet"/></svg></div>
+        <h3>Vidange</h3><p>Huile moteur et filtres — entretien régulier pour la longévité de votre moteur.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="sec" id="avis">
+  <div class="sw rv">
+    <div class="sh">
+      <span class="lx">Ils nous font confiance</span>
+      <h2 class="t2">104 avis · <span style="color:#d4922c">4,9 / 5</span></h2>
+      <p class="bl" style="max-width:460px;margin:0 auto">L'avis de nos clients est notre meilleure carte de visite.</p>
+    </div>
+    <div class="svp">
+      <div class="strack" id="strack">
+        <div class="rc flt">
+          <div class="rcs"><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg></div>
+          <p class="rct">"Un garage sérieux et professionnel. Intervention rapide, devis clair, aucune mauvaise surprise. Je recommande vivement à toute ma famille !"</p>
+          <div class="rca"><div class="rcav">M</div><div><div class="rcn">Marie T.</div><div class="rcd">Il y a 2 semaines</div></div></div>
+        </div>
+        <div class="rc flt">
+          <div class="rcs"><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg></div>
+          <p class="rct">"Accueil rapide et sympathique. Prise en charge immédiate pour mes freins. Équipe à l'écoute, honnête sur les tarifs et très compétente."</p>
+          <div class="rca"><div class="rcav">J</div><div><div class="rcn">Jean-Luc P.</div><div class="rcd">Il y a 1 mois</div></div></div>
+        </div>
+        <div class="rc flt">
+          <div class="rcs"><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg></div>
+          <p class="rct">"Garage de confiance depuis plus de 15 ans pour toute ma famille. Même qualité, même sérieux année après année. Merci à toute l'équipe !"</p>
+          <div class="rca"><div class="rcav">S</div><div><div class="rcn">Sophie R.</div><div class="rcd">Il y a 3 semaines</div></div></div>
+        </div>
+        <div class="rc flt">
+          <div class="rcs"><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg></div>
+          <p class="rct">"Excellent diagnostic, réparation dans les délais annoncés. Prix juste et transparent. Je n'irai plus nulle part ailleurs à Nevers."</p>
+          <div class="rca"><div class="rcav">A</div><div><div class="rcn">Antoine D.</div><div class="rcd">Il y a 2 mois</div></div></div>
+        </div>
+        <div class="rc flt">
+          <div class="rcs"><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg><svg width="14" height="14"><use href="#ic-star"/></svg></div>
+          <p class="rct">"Très satisfait de l'entretien de mon véhicule. Personnel compétent, transparent, vraiment professionnel. Note maximale pleinement méritée !"</p>
+          <div class="rca"><div class="rcav">L</div><div><div class="rcn">Laurent M.</div><div class="rcd">Il y a 5 semaines</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="snav">
+      <button class="snb" id="sprev" aria-label="Précédent">
+        <svg width="18" height="18" style="stroke:var(--tx1)"><use href="#ic-chevron-left"/></svg>
+      </button>
+      <div class="sdots" id="sdots"></div>
+      <button class="snb" id="snext" aria-label="Suivant">
+        <svg width="18" height="18" style="stroke:var(--tx1)"><use href="#ic-chevron-right"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- HORAIRES -->
+<section class="sec" id="horaires">
+  <div class="sw rv">
+    <div class="hl">
+      <div class="hinfo">
+        <span class="lx">Nous trouver</span>
+        <h2 class="t2">Horaires<br/>d'ouverture</h2>
+        <div class="hadr">
+          <svg width="16" height="16"><use href="#ic-map-pin"/></svg>
+          <span>19 Place Chaméane<br/>58000 Nevers, France</span>
+        </div>
+        <a href="https://maps.google.com/?q=19+Place+Chaméane+58000+Nevers" target="_blank" rel="noopener" class="btn bp" style="margin-bottom:10px">
+          <svg class="ico" width="15" height="15" style="stroke:var(--tx1)"><use href="#ic-map"/></svg>
+          Ouvrir dans Maps
+        </a><br/>
+        <a href="tel:+33386610820" class="btn bpr" style="margin-top:8px">
+          <svg class="ico" width="15" height="15"><use href="#ic-phone"/></svg>
+          03 86 61 08 20
+        </a>
+      </div>
+      <div class="htbl flt rv" data-d="70">
+        <div class="hr2 op"><span class="hdot"></span><span class="hd">Lundi</span><span class="ht">08h30–12h00 · 14h00–17h30</span></div>
+        <div class="hr2 op"><span class="hdot"></span><span class="hd">Mardi</span><span class="ht">08h30–12h00 · 14h00–17h30</span></div>
+        <div class="hr2 cl"><span class="hdot"></span><span class="hd">Mercredi</span><span class="ht">Fermé</span></div>
+        <div class="hr2 op"><span class="hdot"></span><span class="hd">Jeudi</span><span class="ht">08h30–12h00 · 14h00–17h30</span></div>
+        <div class="hr2 op"><span class="hdot"></span><span class="hd">Vendredi</span><span class="ht">08h30–12h00 · 14h00–17h30</span></div>
+        <div class="hr2 cl"><span class="hdot"></span><span class="hd">Samedi</span><span class="ht">Fermé</span></div>
+        <div class="hr2 cl"><span class="hdot"></span><span class="hd">Dimanche</span><span class="ht">Fermé</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact">
+  <div class="sw rv">
+    <div class="sh">
+      <span class="lx">Prenons contact</span>
+      <h2 class="t2">Appelez-nous<br/>dès maintenant</h2>
+    </div>
+    <div class="cl2">
+      <div class="cleft rv" data-d="0">
+        <div class="cicon">
+          <svg width="26" height="26"><use href="#ic-phone"/></svg>
+        </div>
+        <a href="tel:+33386610820" class="cphone">03 86 61 08 20</a>
+        <p class="cav">Disponible Lundi, Mardi, Jeudi &amp; Vendredi<br/>de 08h30 à 12h00 et 14h00 à 17h30</p>
+        <a href="tel:+33386610820" class="btn bpr blg">
+          <svg class="ico" width="17" height="17"><use href="#ic-phone"/></svg>
+          Appeler maintenant
+        </a>
+        <div class="trust-list">
+          <div class="trust-item">
+            <svg width="14" height="14"><use href="#ic-check"/></svg>
+            Devis gratuit
+          </div>
+          <div class="trust-item">
+            <svg width="14" height="14"><use href="#ic-shield"/></svg>
+            Garantie pièces & main d'œuvre
+          </div>
+          <div class="trust-item">
+            <svg width="14" height="14"><use href="#ic-award"/></svg>
+            4,9/5 · 104 avis Google
+          </div>
+        </div>
+      </div>
+      <div class="cform-wrap rv" data-d="75">
+        <h3 class="t3" style="margin-bottom:20px">Envoyer un message</h3>
+        <form class="cform" id="cf" onsubmit="sf(event)">
+          <div class="fg"><label for="fn">Nom</label><input type="text" id="fn" name="name" placeholder="Votre nom complet" autocomplete="name" required/></div>
+          <div class="fg"><label for="ft">Téléphone</label><input type="tel" id="ft" name="tel" placeholder="06 00 00 00 00" autocomplete="tel" required/></div>
+          <div class="fg"><label for="fm">Message</label><textarea id="fm" name="msg" rows="4" placeholder="Décrivez votre besoin…" required></textarea></div>
+          <button type="submit" class="btn bpr bfw">
+            <svg class="ico" width="15" height="15"><use href="#ic-send"/></svg>
+            Envoyer le message
+          </button>
+          <div class="fok" id="fok">Message envoyé — nous vous rappellerons très vite !</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="fgw">
+    <strong>Garage des Charmilles</strong>
+    <span class="fdv"></span>
+    <span>19 Place Chaméane, 58000 Nevers</span>
+    <span class="fdv"></span>
+    <a href="tel:+33386610820">03 86 61 08 20</a>
+    <span class="fdv"></span>
+    <span>4,9 / 5 · 104 avis</span>
+    <span class="fdv"></span>
+    <span style="color:var(--tx3)">© 2025 Garage des Charmilles</span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar" role="navigation" aria-label="Actions rapides">
+  <a href="tel:+33386610820" class="mb mbc">
+    <svg width="16" height="16"><use href="#ic-phone"/></svg>
+    Appeler
+  </a>
+  <a href="https://maps.google.com/?q=19+Place+Chaméane+58000+Nevers" target="_blank" rel="noopener" class="mb mbm">
+    <svg width="16" height="16"><use href="#ic-map-pin"/></svg>
+    Itinéraire
+  </a>
+</div>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('on',scrollY>28),{passive:true});
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const t=document.querySelector(a.getAttribute('href'));
+  if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+}));
+
+const rvObs=new IntersectionObserver(entries=>entries.forEach(en=>{
+  if(!en.isIntersecting)return;
+  setTimeout(()=>en.target.classList.add('in'),+en.target.dataset.d||0);
+  rvObs.unobserve(en.target);
+}),{threshold:.09,rootMargin:'0px 0px -28px 0px'});
+document.querySelectorAll('.rv').forEach(el=>rvObs.observe(el));
+
+function cu(el){
+  const to=parseFloat(el.dataset.to),dc=+el.dataset.dc||0,dur=1400,t0=performance.now();
+  (function f(now){
+    const p=Math.min((now-t0)/dur,1),e=1-Math.pow(2,-10*p);
+    el.textContent=dc?(e*to).toFixed(dc):Math.round(e*to);
+    if(p<1)requestAnimationFrame(f);
+  })(t0);
+}
+const cuObs=new IntersectionObserver(entries=>entries.forEach(en=>{
+  if(!en.isIntersecting)return;cu(en.target);cuObs.unobserve(en.target);
+}),{threshold:.8});
+document.querySelectorAll('.cnt').forEach(el=>cuObs.observe(el));
+
+(()=>{
+  const track=document.getElementById('strack'),dotsW=document.getElementById('sdots');
+  if(!track)return;
+  const cards=track.querySelectorAll('.rc'),N=cards.length;
+  let cur=0,tmr=null,gap=11;
+  for(let i=0;i<N;i++){
+    const d=document.createElement('div');
+    d.className='sdot'+(i===0?' on':'');
+    d.onclick=()=>go(i,true);dotsW.appendChild(d);
+  }
+  const cw=()=>cards[0].getBoundingClientRect().width+gap;
+  function go(idx,rst){
+    cur=((idx%N)+N)%N;
+    track.style.transform=`translateX(${-cur*cw()}px)`;
+    dotsW.querySelectorAll('.sdot').forEach((d,i)=>d.classList.toggle('on',i===cur));
+    if(rst){clearInterval(tmr);start();}
+  }
+  function start(){tmr=setInterval(()=>go(cur+1,false),4400);}
+  document.getElementById('sprev').onclick=()=>go(cur-1,true);
+  document.getElementById('snext').onclick=()=>go(cur+1,true);
+  let tx=0;
+  track.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+  track.addEventListener('touchend',e=>{const dx=tx-e.changedTouches[0].clientX;if(Math.abs(dx)>38)go(cur+(dx>0?1:-1),true);});
+  window.addEventListener('resize',()=>go(cur,false));
+  start();
+})();
+
+function sf(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('[type=submit]'),ok=document.getElementById('fok');
+  btn.textContent='Envoi en cours…';btn.disabled=true;
+  setTimeout(()=>{
+    e.target.reset();btn.innerHTML='<svg width="15" height="15"><use href="#ic-send"/></svg> Envoyer le message';
+    btn.disabled=false;ok.classList.add('show');
+    setTimeout(()=>ok.classList.remove('show'),5200);
+  },1050);
+}
+
+const hero=document.querySelector('.hero');
+if(hero)window.addEventListener('scroll',()=>{
+  if(scrollY<innerHeight)hero.style.transform=`translateY(${scrollY*.15}px)`;
+},{passive:true});
+</script>
+</body>
+</html>
